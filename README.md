@@ -1,5 +1,11 @@
 # Credit Card Fraud Detection
 
+
+## Demo
+
+[Watch the demo video](demo.mp4)
+
+
 End-to-end machine learning project for detecting fraudulent credit card transactions on the real Kaggle dataset (`mlg-ulb/creditcardfraud`, ~0.17% fraud rate).
 
 Built as my DEPI (Digital Egypt Pioneers) capstone project.
