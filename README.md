@@ -1,8 +1,8 @@
 # Credit Card Fraud Detection
 
-https://github.com/user-attachments/assets/d7bc2c6a-4fd7-4170-b6dc-c57a24110881
+![The pipeline running end to end](https://github.com/user-attachments/assets/e4c6a2e1-59e4-492e-915c-a90826f182e4)
 
-*The full pipeline running end to end, 63 seconds. It is also in the repo as [`demo.mp4`](demo.mp4).*
+*The pipeline running end to end, sped up. The full 63-second video is [here](https://github.com/user-attachments/assets/d7bc2c6a-4fd7-4170-b6dc-c57a24110881) and in the repo as [`demo.mp4`](demo.mp4).*
 
 End-to-end machine learning project for detecting fraudulent credit card transactions on the real Kaggle dataset (`mlg-ulb/creditcardfraud`, ~0.17% fraud rate).
 
