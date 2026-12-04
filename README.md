@@ -1,10 +1,8 @@
 # Credit Card Fraud Detection
 
+![The pipeline running end to end](demo.gif)
 
-## Demo
-
-[Watch the demo video](demo.mp4)
-
+*The pipeline running end to end, sped up. [Full video (63 s)](demo.mp4).*
 
 End-to-end machine learning project for detecting fraudulent credit card transactions on the real Kaggle dataset (`mlg-ulb/creditcardfraud`, ~0.17% fraud rate).
 
@@ -36,7 +34,7 @@ Built as my DEPI (Digital Egypt Pioneers) capstone project.
 | SVM-RBF | 0.995 | 0.2162 | 0.7579 | 0.3364 | 0.9709 | 0.4081 |
 | Isolation Forest | 0.9975 | 0.2632 | 0.2632 | 0.2632 | 0.933 | 0.1856 |
 
-With ~0.17% fraud, predicting "all legitimate" already gives 99.8% accuracy, so the primary metrics are **PR-AUC** and **Recall**, not accuracy. The tuned Random Forest catches 82% of fraud at 73% precision (PR-AUC 0.816).
+With ~0.17% fraud, predicting "all legitimate" already gives 99.8% accuracy, so the primary metrics are **PR-AUC** and **Recall**, not accuracy. The tuned Random Forest catches 82.1% of fraud at 72.9% precision (PR-AUC 0.816). The script also optimises the decision threshold for F1 rather than using the default 0.5.
 
 Full numbers: [model_comparison.csv](model_comparison.csv)
 
@@ -57,6 +55,7 @@ python fraud_detection.py
 
 - `fraud_detection.py` — the complete pipeline (single script, sectioned 1–10)
 - `model_comparison.csv` — final metrics for all models
+- `demo.mp4` — 63-second walkthrough of the pipeline running; `demo.gif` is the inline preview above
 
 ## About
 
